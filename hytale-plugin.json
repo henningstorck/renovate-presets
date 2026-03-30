@@ -4,7 +4,8 @@
 		{
 			"matchDepNames": ["com.hypixel.hytale:Server"],
 			"ignoreUnstable": false,
-			"respectLatest": false
+			"respectLatest": false,
+			"minimumReleaseAge": null
 		}
 	]
 }

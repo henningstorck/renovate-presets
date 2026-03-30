@@ -4,7 +4,8 @@
 		{
 			"matchDepNames": ["org.spigotmc:spigot-api"],
 			"ignoreUnstable": false,
-			"respectLatest": false
+			"respectLatest": false,
+			"minimumReleaseAge": null
 		}
 	]
 }
